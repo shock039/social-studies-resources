@@ -334,6 +334,153 @@ const resources = [
     "use": "Retained for later review rather than counted as a required resource.",
     "discipline": "Teaching Strategies & Professional Development",
     "path": "supplemental.html#resource-12"
+  },
+  {
+    "name": "Library of Congress — Baseball Across a Changing Nation",
+    "description": "Primary sources exploring baseball in the context of American society and historical change.",
+    "use": "I used this collection to design a Socratic seminar connecting baseball to broader historical developments.",
+    "discipline": "American History",
+    "path": "american-history.html#resource-7"
+  },
+  {
+    "name": "The American Yawp Reader",
+    "description": "Primary-source companion to the open American history textbook.",
+    "use": "I could pair these documents with textbook excerpts to support historical literacy and vocabulary development.",
+    "discipline": "American History",
+    "path": "american-history.html#resource-8"
+  },
+  {
+    "name": "TCI",
+    "description": "Social studies curriculum and interactive instructional tools.",
+    "use": "I observed how digital annotations can help a teacher monitor reading comprehension; access may require a school subscription.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-13"
+  },
+  {
+    "name": "Shanahan and Shanahan — Teaching Disciplinary Literacy to Adolescents",
+    "description": "Research on the distinct literacy practices of academic disciplines.",
+    "use": "This informs my approach to explicitly modeling how historians interpret evidence.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-14"
+  },
+  {
+    "name": "Masyada and Spinale — Teaching Current Events During a Contentious Time",
+    "description": "Professional reading on teaching current events in contentious contexts.",
+    "use": "I could draw on this reading when planning classroom discussions of controversial issues.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-15"
+  },
+  {
+    "name": "Kahoot!",
+    "description": "Game-based quizzes and classroom review.",
+    "use": "I could use short quizzes to check understanding and identify misconceptions.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-16"
+  },
+  {
+    "name": "Gimkit",
+    "description": "Game-based review and practice.",
+    "use": "I could reinforce vocabulary and foundational content before deeper analysis.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-17"
+  },
+  {
+    "name": "Blooket",
+    "description": "Classroom review games using question sets.",
+    "use": "I could provide varied low-stakes practice opportunities.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-18"
+  },
+  {
+    "name": "Pear Deck",
+    "description": "Interactive presentation and student-response tools.",
+    "use": "I could collect individual responses during instruction rather than relying only on volunteers.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-19"
+  },
+  {
+    "name": "Google Forms",
+    "description": "Digital forms and quizzes.",
+    "use": "I could collect exit tickets and use responses to plan reteaching.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-20"
+  },
+  {
+    "name": "Mentimeter",
+    "description": "Interactive polling and presentation tools.",
+    "use": "I could gather student perspectives and activate prior knowledge.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-21"
+  },
+  {
+    "name": "Poll Everywhere",
+    "description": "Live classroom polling tools.",
+    "use": "I could check understanding and encourage participation from quieter students.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-22"
+  },
+  {
+    "name": "Quizlet",
+    "description": "Digital study sets and practice tools.",
+    "use": "I could support independent vocabulary review and retrieval practice.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-23"
+  },
+  {
+    "name": "AllSides — Classroom Resources",
+    "description": "Media literacy and dialogue teaching materials.",
+    "use": "I could adapt activities to help students evaluate news coverage and engage in respectful conversation.",
+    "discipline": "Teaching Strategies & Professional Development",
+    "path": "supplemental.html#resource-24"
+  },
+  {
+    "name": "AllSides Media Bias Chart",
+    "description": "A comparison of news outlets using AllSides’ political-bias ratings.",
+    "use": "Students can compare coverage and critically examine the ratings themselves rather than treating them as definitive.",
+    "discipline": "Civics / American Government",
+    "path": "civics.html#resource-7"
+  },
+  {
+    "name": "ProCon",
+    "description": "Background and opposing arguments on public questions.",
+    "use": "I could use these materials as starting points for structured academic controversy, while checking evidence independently.",
+    "discipline": "Civics / American Government",
+    "path": "civics.html#resource-8"
+  },
+  {
+    "name": "Lower Sioux Indian Community — Constitution",
+    "description": "A tribal constitution provided by the Lower Sioux Indian Community.",
+    "use": "Students can compare governing structures and rights with the U.S. Constitution while recognizing tribal sovereignty.",
+    "discipline": "Civics / American Government",
+    "path": "civics.html#resource-9"
+  },
+  {
+    "name": "National Archives — Declaration of Independence",
+    "description": "The founding document and related historical context.",
+    "use": "I could connect the principles of the Declaration to contemporary news and evidence-based classroom discussion.",
+    "discipline": "Civics / American Government",
+    "path": "civics.html#resource-10"
+  },
+  {
+    "name": "Leech Lake Band of Ojibwe — History",
+    "description": "Historical information from the Leech Lake Band of Ojibwe.",
+    "use": "I could pair this with tribal and federal documents to examine sovereignty and historical perspectives.",
+    "discipline": "Minnesota History",
+    "path": "minnesota-history.html#resource-7"
+  },
+  {
+    "name": "Minnesota Historical Society — Collections Online",
+    "description": "Searchable photographs, objects, maps and oral histories.",
+    "use": "Students can practice visual inquiry using historical photographs and investigate Minnesota migration and community history.",
+    "discipline": "Minnesota History",
+    "path": "minnesota-history.html#resource-8"
+  },
+  {
+    "name": "Minnesota Digital Library — Primary Source Sets",
+    "description": "Thematic Minnesota history collections with inquiry prompts.",
+    "use": "These are useful companion materials for the primary-source lessons I have developed.",
+    "discipline": "Minnesota History",
+    "path": "minnesota-history.html#resource-9"
   }
 ];
 const input=document.querySelector('#search');
